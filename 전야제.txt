@@ -1,0 +1,11 @@
+HAPPY TEENS 배포 파일
+
+- index.html : 실행 파일
+
+배포 방법
+1. 이 폴더의 index.html을 웹 호스팅 서비스에 업로드하세요.
+2. Netlify를 사용하는 경우 폴더 전체를 드래그 앤 드롭하면 배포할 수 있습니다.
+3. GitHub Pages를 사용하는 경우 저장소 최상위 경로에 index.html을 올리고 Pages를 활성화하세요.
+
+별도 빌드 과정 없이 index.html을 브라우저에서 열어 실행할 수 있는 단일 HTML 파일입니다.
+권장 브라우저: 최신 Chrome 또는 Safari.
